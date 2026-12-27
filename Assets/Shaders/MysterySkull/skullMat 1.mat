@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: skullMat 1
+  m_Shader: {fileID: -6465566751694194690, guid: 14604c0669746b3498617c1d1e28fd67,
+    type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_4A08C2D:
+        m_Texture: {fileID: 2800000, guid: 63901a220f3270747840724999a6b2f3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_C778D851:
+        m_Texture: {fileID: 2800000, guid: 72f8903b59d262643847292712370278, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_D6870391:
+        m_Texture: {fileID: 2800000, guid: 97d2e1b1ab2f8ae4d93b7774a1636323, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_ECA3465A:
+        m_Texture: {fileID: 2800000, guid: 5c8cfe6456d54bf4c86b9520cc1d5be4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_48B85085_Texture_1:
+        m_Texture: {fileID: 2800000, guid: d303ea35e422e4e47827a6ea685d589b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_8167F1FC_Texture_1:
+        m_Texture: {fileID: 2800000, guid: f12c645c81b9117488f05aefce2ba7ec, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_F519BBB0_Texture_1:
+        m_Texture: {fileID: 2800000, guid: 190feb8ee4ab2f04fa32d00c46b389e7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - Vector1_A21BDFA7: 3.15
+    - Vector1_A32053B1: 0.03
+    - Vector1_ABEB9AC5: 0
+    - Vector1_D28C66CD: 0
+    m_Colors:
+    - Vector2_7BF474C4: {r: 6, g: 6, b: 0, a: 0}

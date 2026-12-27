@@ -1,0 +1,82 @@
+﻿#BrainRegion Lóbulo Frontal
+Los lóbulos prefrontales son el sustrato anatómico para las funciones ejecutivas.
+
+Las funciones ejecutivas son aquellas que nos permiten dirigir nuestra conducta 
+hacia un fin y comprenden la atención, planificación, secuenciación y reorientación sobre nuestros actos. 
+
+
+#BrainRegion Lóbulo Parietal
+Tiene dos funciones principales: somatosensación y la integración 
+sensomotora integra visual, auditiva y somatosensorial información 
+con el fin de guiar el comportamiento.
+
+Aquí es donde los impulsos de la piel, tales como calor, frío, dolor y el tacto, se interpretan.
+Es la entrada sensorial que proviene de un área del cuerpo (como por ejemplo los dedos). 
+La superficie del lóbulo parietal está implicada en el procesamiento de la información.
+
+Es un elemento esencial de la información espacial, 
+nos proporciona la capacidad de juzgar
+el tamaño, la distancia y la forma de los objetos. 
+
+
+#BrainRegion Lóbulo Occipital
+Los lóbulos occipitales son el centro de procesamiento de nuestro sistema visual de la percepción.
+
+Reciben información visual de esta área, desde donde esta información va a otras zonas 
+cerebrales que se especializan en otros temas.4​ La lesión del área visual primaria, 
+produce ceguera completa de una zona del campo visual, cuya extensión dependerá del tamaño del área lesionada. 
+
+
+#BrainRegion Lóbulo Temporal
+Alberga la corteza primaria de la audición del cerebro; 
+maneja el lenguaje auditivo y los sistemas de comprensión del habla. 
+
+Además, desempeña un papel importante en tareas visuales complejas, como el reconocimiento de rostros.
+
+El lóbulo temporal se ocupa de varias funciones, incluido el lenguaje. 
+Cuando se escucha música o se escucha hablar a alguien, esta región se encarga de descifrar la información. 
+El procesamiento de información de audio y memoria auditiva se gestionan aquí. 
+Es decir, recibe y procesa información procedente de los oídos. 
+También contribuye al equilibrio, y regula ciertas emociones como la ansiedad, el placer y la ira.
+
+
+#BrainRegion Cerebelo 
+El cerebelo es una región del encéfalo cuya función principal es de integrar las vías sensitivas y las vías motoras. 
+
+Existe una gran cantidad de haces nerviosos que conectan el cerebelo con otras estructuras encefálicas y con la médula espinal. 
+El cerebelo integra toda la información recibida para precisar y controlar 
+las órdenes que la corteza cerebral envía al aparato locomotor a través de las vías motoras. 
+Es el regulador del temblor fisiológico.
+
+
+#BrainRegion Mesencéfalo
+Conduce impulsos motores desde la corteza cerebral hasta el puente troncoencefálico y conduce impulsos sensitivos desde la médula espinal hasta el tálamo.
+
+Los tubérculos cuadrigéminos superiores coordinan los movimientos de los globos oculares en respuesta a estímulos visuales y a otros estímulos, y los tubérculos cuadrigéminos inferiores coordinan los movimientos de la cabeza y tronco en respuesta a estímulos auditivos.
+
+Contiene el núcleo de origen para los nervios craneales III (nervio oculomotor) y IV (nervio patético).
+
+El mesencéfalo también se relaciona con algunos aspectos de la visión, la audición, el sueño y no vigilia.
+
+
+#BrainRegion Puente de Valorio
+En cuenta con sus funciones se puede definir a la protuberancia anular como un órgano de conducción y un centro funcional.
+
+Órgano de conducción: Por la protuberancia pasan las vías sensitivas que van de la médula al cerebro y viceversa. Como todas las fibras han cruzado, sea en la médula sea en el bulbo raquídeo, todas las fibras de la protuberancia se relacionan con el lado opuesto del cuerpo.
+
+Centro funcional: La protuberancia anular es el centro de la estación; sin este órgano, no podemos quedarnos de pie y caeríamos inmediatamente. Además, es un centro de asociación que interviene en las emociones y determina los fenómenos fisiológicos que las acompañan como la aceleración del pulso, de la respiración, etc.
+
+
+#BrainRegion Bulbo Raquídeo
+La médula oblongada o bulbo raquídeo es el más bajo 
+de los tres segmentos del tronco del encéfalo. 
+
+Contiene las fibras nerviosas sensitivas ascendentes de la 
+médula espinal a la corteza cerebral y sus núcleos relacionados. 
+También contienen las vías descendentes motoras desde la 
+corteza hacia la médula espinal y de parte de las fibras nerviosas que 
+conectan el tronco del encéfalo con el cerebelo.
+
+Además, contiene gran cantidad de núcleos que regulan 
+las funciones cardiacas, respiratorias, 
+gastrointestinales y del sistema nervioso autónomo.

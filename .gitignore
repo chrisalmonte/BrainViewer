@@ -10,6 +10,10 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
+/Assets/Res/Fonts/
+/Assets/Res/Fonts.meta
+/Assets/TestMaterial/
+/Assets/TestMaterial.meta
 *.log
 
 # MemoryCaptures can get excessive in size.
